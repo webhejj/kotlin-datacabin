@@ -11,4 +11,6 @@ plugins {
 }
 
 rootProject.name = "kotlin-datacabin"
-include("app")
+include("datacabin-app")
+include("datacabin-catalog")
+includeBuild("../statik")
